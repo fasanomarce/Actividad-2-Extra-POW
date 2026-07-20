@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Editar Personaje</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="detail-container">
+        <header>
+            <h1>Editar Personaje</h1>
+        </header>
+        
+        <form id="editCharacterForm" class="profile-card">
+            <!-- La imagen se mantendrá estática arriba -->
+            <div id="image-container"></div>
+            
+            <input type="hidden" id="char-id">
+            
+            <div class="details-grid">
+                <div class="input-group">
+                    <label>Nombre</label>
+                    <input type="text" id="char-name" required>
+                </div>
+                <div class="input-group">
+                    <label>Especie</label>
+                    <input type="text" id="char-species" required>
+                </div>
+                <div class="input-group">
+                    <label>Género</label>
+                    <input type="text" id="char-gender" required>
+                </div>
+                <div class="input-group">
+                    <label>Estado</label>
+                    <input type="text" id="char-status" required>
+                </div>
+            </div>
+            
+            <button type="submit" style="width: 100%; margin-top: 1rem;">Guardar Cambios</button>
+        </form>
+
+        <div class="auth-links">
+            <a href="index.html">← Volver a la tabla</a>
+        </div>
+    </main>
+    
+    <script src="storage.js"></script>
+    <script src="api.js"></script>
+    <script src="details.js"></script>
+</body>
+</html>

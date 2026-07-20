@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detalle del Episodio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="detail-container">
+        <header>
+            <h1 id="ep-title">Detalle del Episodio</h1>
+            <p>Modifica los campos a continuación para actualizar la información.</p>
+        </header>
+        
+        <form id="editEpisodeForm">
+            <input type="hidden" id="ep-id">
+            <div class="input-group">
+                <label for="ep-name">Nombre del Episodio</label>
+                <input type="text" id="ep-name" required>
+            </div>
+            <div class="input-group">
+                <label for="ep-date">Fecha de Emisión</label>
+                <input type="text" id="ep-date" required>
+            </div>
+            <div class="input-group">
+                <label for="ep-code">Código del Episodio</label>
+                <input type="text" id="ep-code" required>
+            </div>
+            <button type="submit">Guardar Cambios</button>
+        </form>
+
+        <div class="auth-links">
+            <a href="index.html">← Volver a la tabla</a>
+        </div>
+    </main>
+
+    <script src="storage.js"></script>
+    <script src="api.js"></script>
+    <script src="details.js"></script>
+</body>
+</html>
